@@ -395,6 +395,7 @@ section{padding:5rem 0}
           <div class="skill-bar-bg"><div class="skill-bar" data-w="80"></div></div>
         </div>
         <div class="skill-badge-grid">
+          <span class="skill-badge">FastAPI</span>
           <span class="skill-badge">NumPy</span>
           <span class="skill-badge">Pandas</span>
           <span class="skill-badge">JWT Auth</span>
@@ -419,6 +420,8 @@ section{padding:5rem 0}
           <div class="skill-bar-bg"><div class="skill-bar" data-w="65"></div></div>
         </div>
         <div class="skill-badge-grid">
+          <span class="skill-badge">PostgreSQL</span>
+          <span class="skill-badge">RAG</span>
           <span class="skill-badge">VS Code</span>
           <span class="skill-badge">Postman</span>
           <span class="skill-badge">AI Integration</span>
@@ -473,6 +476,40 @@ section{padding:5rem 0}
           <div class="exp-org">Mathematics &amp; Olympiad Teaching</div>
           <div class="exp-period">Ongoing</div>
           <div class="exp-desc">Teaching mathematics to students from different backgrounds and helping them build strong problem-solving skills. I work with both academic and Math Olympiad students, focusing on making difficult concepts feel much more natural and easier to understand.</div>
+        </div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">◈</div>
+        <div>
+          <div class="exp-role">Participant, Infinity AI BuildFest 2026</div>
+          <div class="exp-org">CloudCamp Bangladesh · BRAC University, Dhaka</div>
+          <div class="exp-period">12 June 2026</div>
+          <div class="exp-desc">Took part in the national AI build competition, where university teams from across Bangladesh built working AI products in a single day.</div>
+        </div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">⟁</div>
+        <div>
+          <div class="exp-role">Participant, International AI Builders Congress 2026</div>
+          <div class="exp-org">CloudCamp Bangladesh · Daffodil International University</div>
+          <div class="exp-period">2026 · Showcase day: 26 December 2026</div>
+          <div class="exp-desc">Building an AI project as part of the Congress's builder program, which runs from July to December and ends with a showcase day in Dhaka.</div>
+        </div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">⬡</div>
+        <div>
+          <div class="exp-role">Hackathon Participant, MU CSE Fest</div>
+          <div class="exp-org">Metropolitan University, Sylhet</div>
+          <div class="exp-desc">Competed in the hackathon held during the CSE Fest at Metropolitan University.</div>
+        </div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-icon">⌖</div>
+        <div>
+          <div class="exp-role">Hackathon Participant, RUET CSE Fest</div>
+          <div class="exp-org">Rajshahi University of Engineering &amp; Technology</div>
+          <div class="exp-desc">Competed in the hackathon held during the CSE Fest at RUET.</div>
         </div>
       </div>
       <div class="exp-card">
@@ -537,6 +574,21 @@ section{padding:5rem 0}
           </div>
           <div class="project-name">KeenKeeper</div>
           <div class="project-desc">A friendship management app to track meaningful relationships — log interactions, view timelines, and visualize friendship analytics with charts.</div>
+          <button class="project-view-btn">View Details →</button>
+        </div>
+      </div>
+
+      <div class="project-card" onclick="openModal(3)">
+        <div class="project-img"><span class="project-img-placeholder">⌬</span></div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">FastAPI</span>
+            <span class="project-tag">LightGBM</span>
+            <span class="project-tag">Next.js</span>
+          </div>
+          <div class="project-name">texHAAB</div>
+          <div class="project-desc">A recommender for knit fabric factories. Enter a fabric spec and it suggests machine diameter, gauge, yarn count, lycra denier and stitch length, learned from real production history.</div>
           <button class="project-view-btn">View Details →</button>
         </div>
       </div>
@@ -639,7 +691,7 @@ section{padding:5rem 0}
       <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
     </a>
   </div>
-  <p class="footer-text">Designed & built with <span>♥</span> by Muhatarima Medha &nbsp;·&nbsp; © 2025</p>
+  <p class="footer-text">© 2025 Muhatarima Medha</p>
 </footer>
 
 <script>
@@ -714,6 +766,15 @@ const projects=[
     challenge:'Persisting interaction logs across page refreshes using Local Storage while keeping the timeline state in sync with React was tricky. Rendering the Recharts pie chart responsively across screen sizes also required fine-tuning.',
     future:'Add a backend to sync data across devices, friend categories, reminder notifications, and export friendship history.',
     live:'https://taupe-unicorn-0a3157.netlify.app/',github:'https://github.com/Muhatarima/CoreReactProject'
+  },
+  {
+    name:'texHAAB',
+    tags:['Python','FastAPI','LightGBM','pandas','Next.js'],
+    desc:'In knit fabric manufacturing, the machine setup for a new order (diameter, gauge, yarn count, lycra denier, stitch length) usually depends on a few senior staff. texHAAB learns that experience from a factory\'s own order history and recommends a starting recipe for a new fabric spec. It is meant to speed up planning and keep expert knowledge in the factory, not to replace the knitter\'s judgement.',
+    tech:'Data pipeline in Python and pandas with ten rule-based parsers that turned 104,152 raw order lines from a Bangladeshi knit factory (2022 to 2023) into 75,221 validated records. One LightGBM model per recipe parameter, with stitch length chained on the predicted gauge and yarn count. Served through a FastAPI backend with input validation. Tested with pytest and GitHub Actions. The web interface is built with Next.js and deployed on Vercel.',
+    challenge:'Order entries were inconsistent, with values like "70/ inch Open", "188 CM (74 INCH)" and "TW40S2", so most of the work went into parsing and validating them. Testing used a time-based split on 8,849 later orders the models had never seen. Gauge was predicted with 96.3% accuracy and yarn count with 80.7% exact and 90.7% within two counts, against 36.5% for a most-common-choice baseline.',
+    future:'Add fabric tightness (wales and courses per inch) and exact fibre percentages as inputs, since the remaining error comes from information that is not yet recorded. Then run a pilot with the factory\'s knitting team to measure real accuracy and planning time saved.',
+    live:'https://texhaab.vercel.app/',github:''
   }
 ];
 
@@ -729,7 +790,7 @@ function openModal(i){
   const links=document.getElementById('modalLinks');
   links.innerHTML=`
     <a href="${p.live}" class="modal-link live" target="_blank">🌐 Live Demo</a>
-    <a href="${p.github}" class="modal-link github" target="_blank">⌥ GitHub Repo</a>
+    ${p.github?`<a href="${p.github}" class="modal-link github" target="_blank">⌥ GitHub Repo</a>`:''}
   `;
   document.getElementById('modalOverlay').classList.add('open');
   document.body.style.overflow='hidden';
