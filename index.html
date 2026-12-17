@@ -131,6 +131,23 @@ section{position:relative;z-index:1}
 .edu-period{font-family:var(--font-mono);font-size:.75rem;color:var(--text-dim);margin-bottom:.75rem}
 .edu-desc{color:var(--text-secondary);font-size:.9rem;line-height:1.7}
 
+/* ── TEACHING ── */
+#teaching{padding:8rem 0}
+.teach-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem}
+.teach-stat{background:var(--glass);border:1px solid var(--glass-border);border-radius:14px;padding:1.5rem;text-align:center;transition:all .3s}
+.teach-stat:hover{border-color:rgba(168,85,247,0.4);background:var(--purple-glow2)}
+.teach-stat-num{font-family:var(--font-display);font-size:2.2rem;font-weight:800;color:var(--purple);line-height:1}
+.teach-stat-label{font-size:.8rem;color:var(--text-secondary);margin-top:.5rem}
+.teach-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.teach-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:14px;padding:1.75rem;transition:all .3s}
+.teach-card:hover{border-color:rgba(168,85,247,0.4)}
+.teach-card-title{font-family:var(--font-display);font-size:1.05rem;font-weight:700;margin-bottom:.35rem}
+.teach-card-sub{color:var(--purple);font-size:.8rem;font-family:var(--font-mono);margin-bottom:.75rem}
+.teach-card-text{color:var(--text-secondary);font-size:.9rem;line-height:1.7}
+.teach-card-text ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.teach-card-text li::before{content:'▹ ';color:var(--purple)}
+@media(max-width:900px){.teach-stats,.teach-grid{grid-template-columns:1fr}}
+
 /* ── EXPERIENCE ── */
 #experience{padding:8rem 0;background:linear-gradient(180deg,transparent,rgba(34,211,238,0.02),transparent)}
 .exp-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:14px;padding:2rem;margin-bottom:1.5rem;display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:start;transition:all .3s}
@@ -243,6 +260,7 @@ section{padding:5rem 0}
     <li><a href="#skills">Skills</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#teaching">Teaching</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -255,6 +273,7 @@ section{padding:5rem 0}
   <a href="#skills" onclick="toggleMenu()">Skills</a>
   <a href="#education" onclick="toggleMenu()">Education</a>
   <a href="#experience" onclick="toggleMenu()">Experience</a>
+  <a href="#teaching" onclick="toggleMenu()">Teaching</a>
   <a href="#projects" onclick="toggleMenu()">Projects</a>
   <a href="#contact" onclick="toggleMenu()">Contact</a>
 </div>
@@ -453,7 +472,7 @@ section{padding:5rem 0}
           <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
           <div class="edu-institution">Adamjee Cantonment College — Dhaka</div>
           <div class="edu-period">2022 – 2023</div>
-          <div class="edu-desc">Completed Higher Secondary education in science, where my interest in mathematics and problem-solving started growing naturally and eventually led me toward programming.</div>
+          <div class="edu-desc">Completed Higher Secondary education in science with a GPA of 5.00 out of 5.00, where my interest in mathematics and problem-solving started growing naturally and eventually led me toward programming.</div>
         </div>
       </div>
     </div>
@@ -525,11 +544,57 @@ section{padding:5rem 0}
   </div>
 </section>
 
+<!-- TEACHING -->
+<section id="teaching">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">05. teaching</p>
+      <h2 class="section-title">Teaching &amp; <span>Olympiad</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="reveal">
+      <div class="teach-stats">
+        <div class="teach-stat"><div class="teach-stat-num">4+</div><div class="teach-stat-label">years of private tutoring</div></div>
+        <div class="teach-stat"><div class="teach-stat-num">4+</div><div class="teach-stat-label">years of university admission coaching</div></div>
+        <div class="teach-stat"><div class="teach-stat-num">3+</div><div class="teach-stat-label">years of Math Olympiad coaching</div></div>
+      </div>
+      <div class="teach-grid">
+        <div class="teach-card">
+          <div class="teach-card-title">Banglar Math</div>
+          <div class="teach-card-sub">Mathematics Instructor</div>
+          <div class="teach-card-text">Mentored Cambridge and Edexcel students for WMTC 2024–2025 and for BdMO National preparation.</div>
+        </div>
+        <div class="teach-card">
+          <div class="teach-card-title">Bangladesh Mathematical Olympiad</div>
+          <div class="teach-card-sub">Academic Team · Question Setter · Camp Instructor</div>
+          <div class="teach-card-text">Part of the BdMO academic team, setting olympiad problems and instructing at the National Camp. Began as a BdMO National Camper (2020–2022).</div>
+        </div>
+        <div class="teach-card">
+          <div class="teach-card-title">What I Teach</div>
+          <div class="teach-card-sub">Cambridge · Edexcel · National Curriculum</div>
+          <div class="teach-card-text">Mathematics, Further Mathematics, Physics and Chemistry for English medium, English version and Bangla medium students, from school level to HSC. I also coach for admission to BUET, DU, BUTEX, CUET, KUET, RUET, MIST, IUT, JU and others.</div>
+        </div>
+        <div class="teach-card">
+          <div class="teach-card-title">Olympiad Record</div>
+          <div class="teach-card-sub">As a student</div>
+          <div class="teach-card-text">
+            <ul>
+              <li>International Youth Math Challenge (IYMC) Finalist</li>
+              <li>Bangladesh Physics Olympiad (BdPhO) Divisional Winner</li>
+              <li>Junior Science Olympiad Divisional Winner</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PROJECTS -->
 <section id="projects">
   <div class="container">
     <div class="reveal">
-      <p class="section-label">05. projects</p>
+      <p class="section-label">06. projects</p>
       <h2 class="section-title">What I've <span>Built</span></h2>
       <div class="section-line"></div>
     </div>
@@ -634,7 +699,7 @@ section{padding:5rem 0}
 <section id="contact">
   <div class="container">
     <div class="reveal">
-      <p class="section-label">06. contact</p>
+      <p class="section-label">07. contact</p>
       <h2 class="section-title">Get In <span>Touch</span></h2>
       <div class="section-line"></div>
     </div>
