@@ -132,7 +132,7 @@ section{position:relative;z-index:1}
 .edu-desc{color:var(--text-secondary);font-size:.9rem;line-height:1.7}
 
 /* ── TEACHING ── */
-#teaching{padding:8rem 0}
+#teaching,#hackathons{padding:8rem 0}
 .teach-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem}
 .teach-stat{background:var(--glass);border:1px solid var(--glass-border);border-radius:14px;padding:1.5rem;text-align:center;transition:all .3s}
 .teach-stat:hover{border-color:rgba(168,85,247,0.4);background:var(--purple-glow2)}
@@ -260,6 +260,7 @@ section{padding:5rem 0}
     <li><a href="#skills">Skills</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#hackathons">Hackathons</a></li>
     <li><a href="#teaching">Teaching</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -273,6 +274,7 @@ section{padding:5rem 0}
   <a href="#skills" onclick="toggleMenu()">Skills</a>
   <a href="#education" onclick="toggleMenu()">Education</a>
   <a href="#experience" onclick="toggleMenu()">Experience</a>
+  <a href="#hackathons" onclick="toggleMenu()">Hackathons</a>
   <a href="#teaching" onclick="toggleMenu()">Teaching</a>
   <a href="#projects" onclick="toggleMenu()">Projects</a>
   <a href="#contact" onclick="toggleMenu()">Contact</a>
@@ -498,40 +500,6 @@ section{padding:5rem 0}
         </div>
       </div>
       <div class="exp-card">
-        <div class="exp-icon">◈</div>
-        <div>
-          <div class="exp-role">Participant, Infinity AI BuildFest 2026</div>
-          <div class="exp-org">CloudCamp Bangladesh · BRAC University, Dhaka</div>
-          <div class="exp-period">12 June 2026</div>
-          <div class="exp-desc">Took part in the national AI build competition, where university teams from across Bangladesh built working AI products in a single day.</div>
-        </div>
-      </div>
-      <div class="exp-card">
-        <div class="exp-icon">⟁</div>
-        <div>
-          <div class="exp-role">Participant, International AI Builders Congress 2026</div>
-          <div class="exp-org">CloudCamp Bangladesh · Daffodil International University</div>
-          <div class="exp-period">2026 · Showcase day: 26 December 2026</div>
-          <div class="exp-desc">Building an AI project as part of the Congress's builder program, which runs from July to December and ends with a showcase day in Dhaka.</div>
-        </div>
-      </div>
-      <div class="exp-card">
-        <div class="exp-icon">⬡</div>
-        <div>
-          <div class="exp-role">Hackathon Participant, MU CSE Fest</div>
-          <div class="exp-org">Metropolitan University, Sylhet</div>
-          <div class="exp-desc">Competed in the hackathon held during the CSE Fest at Metropolitan University.</div>
-        </div>
-      </div>
-      <div class="exp-card">
-        <div class="exp-icon">⌖</div>
-        <div>
-          <div class="exp-role">Hackathon Participant, RUET CSE Fest</div>
-          <div class="exp-org">Rajshahi University of Engineering &amp; Technology</div>
-          <div class="exp-desc">Competed in the hackathon held during the CSE Fest at RUET.</div>
-        </div>
-      </div>
-      <div class="exp-card">
         <div class="exp-icon">⌗</div>
         <div>
           <div class="exp-role">Full Stack Developer</div>
@@ -544,11 +512,44 @@ section{padding:5rem 0}
   </div>
 </section>
 
+<!-- HACKATHONS -->
+<section id="hackathons">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">05. hackathons</p>
+      <h2 class="section-title">Hackathons &amp; <span>Competitions</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="teach-grid reveal">
+      <div class="teach-card">
+        <div class="teach-card-title">Infinity AI BuildFest</div>
+        <div class="teach-card-sub">CloudCamp Bangladesh · BRAC University · 2026</div>
+        <div class="teach-card-text">A national competition where university teams from across Bangladesh built working AI products in a single day.</div>
+      </div>
+      <div class="teach-card">
+        <div class="teach-card-title">International AI Builders Congress</div>
+        <div class="teach-card-sub">CloudCamp Bangladesh · Daffodil International University · 2026</div>
+        <div class="teach-card-text">A builder program that runs from July to December and ends with a showcase day in Dhaka. I am building an AI project for it.</div>
+      </div>
+      <div class="teach-card">
+        <div class="teach-card-title">MU CSE Fest Hackathon</div>
+        <div class="teach-card-sub">Metropolitan University · Phitron</div>
+        <div class="teach-card-text">Competed in the hackathon at the MU CSE Fest, organized by Phitron.</div>
+      </div>
+      <div class="teach-card">
+        <div class="teach-card-title">RUET CSE Fest Hackathon</div>
+        <div class="teach-card-sub">Rajshahi University of Engineering &amp; Technology</div>
+        <div class="teach-card-text">Competed in the hackathon held during the CSE Fest at RUET.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- TEACHING -->
 <section id="teaching">
   <div class="container">
     <div class="reveal">
-      <p class="section-label">05. teaching</p>
+      <p class="section-label">06. teaching</p>
       <h2 class="section-title">Teaching &amp; <span>Olympiad</span></h2>
       <div class="section-line"></div>
     </div>
@@ -567,7 +568,7 @@ section{padding:5rem 0}
         <div class="teach-card">
           <div class="teach-card-title">Bangladesh Mathematical Olympiad</div>
           <div class="teach-card-sub">Academic Team · Question Setter · Camp Instructor</div>
-          <div class="teach-card-text">Part of the BdMO academic team, setting olympiad problems and instructing at the National Camp. Began as a BdMO National Camper (2020–2022).</div>
+          <div class="teach-card-text">Part of the BdMO academic team, setting olympiad problems and instructing at the National Camp.</div>
         </div>
         <div class="teach-card">
           <div class="teach-card-title">What I Teach</div>
@@ -579,6 +580,7 @@ section{padding:5rem 0}
           <div class="teach-card-sub">As a student</div>
           <div class="teach-card-text">
             <ul>
+              <li>BdMO National Camper (2020–2022)</li>
               <li>International Youth Math Challenge (IYMC) Finalist</li>
               <li>Bangladesh Physics Olympiad (BdPhO) Divisional Winner</li>
               <li>Junior Science Olympiad Divisional Winner</li>
@@ -594,7 +596,7 @@ section{padding:5rem 0}
 <section id="projects">
   <div class="container">
     <div class="reveal">
-      <p class="section-label">06. projects</p>
+      <p class="section-label">07. projects</p>
       <h2 class="section-title">What I've <span>Built</span></h2>
       <div class="section-line"></div>
     </div>
@@ -616,34 +618,6 @@ section{padding:5rem 0}
       </div>
 
       <div class="project-card" onclick="openModal(1)">
-        <div class="project-img"><span class="project-img-placeholder">◈</span></div>
-        <div class="project-body">
-          <div class="project-tags">
-            <span class="project-tag">React</span>
-            <span class="project-tag">Tailwind CSS</span>
-            <span class="project-tag">DaisyUI</span>
-          </div>
-          <div class="project-name">DigiTools</div>
-          <div class="project-desc">A responsive digital tools buying website with dynamic cart management, product filtering, and interactive pricing — built with React and Tailwind CSS.</div>
-          <button class="project-view-btn">View Details →</button>
-        </div>
-      </div>
-
-      <div class="project-card" onclick="openModal(2)">
-        <div class="project-img"><span class="project-img-placeholder">⟁</span></div>
-        <div class="project-body">
-          <div class="project-tags">
-            <span class="project-tag">React</span>
-            <span class="project-tag">React Router</span>
-            <span class="project-tag">Recharts</span>
-          </div>
-          <div class="project-name">KeenKeeper</div>
-          <div class="project-desc">A friendship management app to track meaningful relationships — log interactions, view timelines, and visualize friendship analytics with charts.</div>
-          <button class="project-view-btn">View Details →</button>
-        </div>
-      </div>
-
-      <div class="project-card" onclick="openModal(3)">
         <div class="project-img"><span class="project-img-placeholder">⌬</span></div>
         <div class="project-body">
           <div class="project-tags">
@@ -699,7 +673,7 @@ section{padding:5rem 0}
 <section id="contact">
   <div class="container">
     <div class="reveal">
-      <p class="section-label">07. contact</p>
+      <p class="section-label">08. contact</p>
       <h2 class="section-title">Get In <span>Touch</span></h2>
       <div class="section-line"></div>
     </div>
@@ -813,24 +787,6 @@ const projects=[
     challenge:'Implementing BetterAuth with protected routes and Google social login required careful session management across Next.js App Router. Setting up category filtering sidebar while maintaining smooth SSR performance was also a key challenge.',
     future:'Book return system, borrow history, admin dashboard, Cloudinary image upload, pagination and advanced filtering.',
     live:'https://online-book-borrowing-platform-gamma.vercel.app/',github:'https://github.com/Muhatarima/Online-Book-Borrowing-Platform-'
-  },
-  {
-    name:'DigiTools',
-    tags:['React','JavaScript','Tailwind CSS','DaisyUI'],
-    desc:'A responsive digital tools buying website where users can browse premium digital products, manage a cart, and explore pricing. Features dynamic product rendering from JSON, add/remove cart functionality, and interactive pricing plans.',
-    tech:'Frontend: React with component-based architecture. Styling: Tailwind CSS + DaisyUI. State: React useState for cart management. Data: Local JSON product data. Deployment: Netlify.',
-    challenge:'Building a smooth cart toggle system that updates the navbar badge count dynamically without a backend or global state library required clean prop-drilling and thoughtful component structure.',
-    future:'Add a backend with real product data, user accounts, order history, and payment integration.',
-    live:'https://fanciful-chebakia-a1f705.netlify.app/',github:'https://github.com/Muhatarima/ReactDigiTool'
-  },
-  {
-    name:'KeenKeeper',
-    tags:['React','React Router','Recharts','Tailwind CSS','Local Storage'],
-    desc:'A friendship management web app that helps users track meaningful relationships. View friend cards, open detailed profiles, log Call/Text/Video interactions, and monitor activity through a timeline and analytics pie chart.',
-    tech:'Frontend: React with React Router DOM for navigation. Charting: Recharts for friendship analytics. Notifications: React Toastify. Persistence: Local Storage for timeline data. Deployment: Netlify.',
-    challenge:'Persisting interaction logs across page refreshes using Local Storage while keeping the timeline state in sync with React was tricky. Rendering the Recharts pie chart responsively across screen sizes also required fine-tuning.',
-    future:'Add a backend to sync data across devices, friend categories, reminder notifications, and export friendship history.',
-    live:'https://taupe-unicorn-0a3157.netlify.app/',github:'https://github.com/Muhatarima/CoreReactProject'
   },
   {
     name:'texHAAB',
